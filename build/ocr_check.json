@@ -1,0 +1,210 @@
+﻿{
+    "p_70_cashcount_unposted_warning.png":  [
+
+                                            ],
+    "x05_chart_accounts.png":  [
+
+                               ],
+    "x22b_po_saved.png":  [
+
+                          ],
+    "flow_system.png":  [
+
+                        ],
+    "x41_rpt_cashier_summary.png":  [
+
+                                    ],
+    "x11_item_view.png":  [
+
+                          ],
+    "p42_senior_id_used.png":  [
+
+                               ],
+    "pr_cashcount.png":  [
+                             [
+                                 224,
+                                 102,
+                                 362,
+                                 121
+                             ]
+                         ],
+    "x03_sidemenu.png":  [
+
+                         ],
+    "x27_je_listing.png":  [
+
+                           ],
+    "x46_rpt_income_statement.png":  [
+
+                                     ],
+    "real_ps_jv.png":  [
+
+                       ],
+    "real_pos_receipt.png":  [
+
+                             ],
+    "real_pos_xreading.png":  [
+
+                              ],
+    "x45_rpt_inventory_summary.png":  [
+
+                                      ],
+    "p40_senior_pwd.png":  [
+
+                           ],
+    "x24c_document_sent.png":  [
+
+                               ],
+    "p02_sales_menu.png":  [
+
+                           ],
+    "p15_sale_saved.png":  [
+
+                           ],
+    "x42_rpt_filters.png":  [
+
+                            ],
+    "flow_purchasing.png":  [
+
+                            ],
+    "x44_rpt_sales_history.png":  [
+
+                                  ],
+    "flow_setup.png":  [
+
+                       ],
+    "real_ps_vpt.png":  [
+
+                        ],
+    "x04_sidemenu_transactions.png":  [
+
+                                      ],
+    "pr_zreading.png":  [
+                            [
+                                224,
+                                102,
+                                362,
+                                121
+                            ]
+                        ],
+    "p14_post_order.png":  [
+
+                           ],
+    "x20_po_listing.png":  [
+
+                           ],
+    "ps_po_preview.png":  [
+
+                          ],
+    "p60_admin_tools.png":  [
+
+                            ],
+    "p13_unposted_list.png":  [
+
+                              ],
+    "x21_po_item_search.png":  [
+
+                               ],
+    "x01_general_menu.png":  [
+
+                             ],
+    "p17_payment_options.png":  [
+
+                                ],
+    "x24_receiving_new_sample.png":  [
+
+                                     ],
+    "p24_held_in_queue.png":  [
+
+                              ],
+    "p22_readings_menu.png":  [
+
+                              ],
+    "real_ps_po.png":  [
+
+                       ],
+    "x23_receiving_listing.png":  [
+
+                                  ],
+    "x12_stockcard_after_receiving.png":  [
+
+                                          ],
+    "p_03_system_menu.png":  [
+
+                             ],
+    "x06_workforce.png":  [
+
+                          ],
+    "x02_branches.png":  [
+
+                         ],
+    "p41_senior_new.png":  [
+
+                           ],
+    "x28_je_new_sample.png":  [
+
+                              ],
+    "p10_transaction.png":  [
+
+                            ],
+    "p11_item_search.png":  [
+
+                            ],
+    "x43_rpt_trial_balance.png":  [
+
+                                  ],
+    "p50_cashier_summary.png":  [
+
+                                ],
+    "x26_collection_new.png":  [
+
+                               ],
+    "p11b_stock_after_sale.png":  [
+
+                                  ],
+    "p16_discount.png":  [
+
+                         ],
+    "x25_collections_listing.png":  [
+
+                                    ],
+    "p23_xreading.png":  [
+
+                         ],
+    "x10_inventory_listing.png":  [
+
+                                  ],
+    "x22_po_new_sample.png":  [
+
+                              ],
+    "pr_or.png":  [
+
+                  ],
+    "flow_daily.png":  [
+
+                       ],
+    "p21_history_details.png":  [
+
+                                ],
+    "p30_recash_count.png":  [
+
+                             ],
+    "p12_order_items.png":  [
+
+                            ],
+    "p20_sales_history.png":  [
+
+                              ],
+    "x24b_receiving_confirm.png":  [
+
+                                   ],
+    "x24a_receiving_load_po.png":  [
+
+                                   ],
+    "x40_reports_index.png":  [
+
+                              ],
+    "p_26_unposted_warning.png":  [
+
+                                  ]
+}

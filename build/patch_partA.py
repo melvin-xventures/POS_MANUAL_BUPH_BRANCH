@@ -1,0 +1,50 @@
+"""Update Part A text for the 1920x1080 captures, saved sample transactions and real printouts."""
+from pathlib import Path
+
+MD = Path(__file__).resolve().parent.parent / "XEMS_POS_Manual.md"
+t = MD.read_text(encoding="utf-8")
+
+R = [
+# legend
+("| **\"SAMPLE\" watermark** | A sample printout made with training data, not a real transaction |",
+ "| **\"SAMPLE\" watermark** | An illustrative printout made with training data. Printouts **without** the watermark are real printouts of the sample transactions saved in the demo database. |"),
+("Keyboard keys are written in square brackets, the way the programs show them: **[F2]**, **[Enter]**, **[Ctrl + O]**.",
+ "Keyboard keys are written in square brackets, the way the programs show them: **[F2]**, **[Enter]**, **[Ctrl + O]**.\n\nAll screenshots were taken at **1920 × 1080**, the most common desktop screen size, so they look the way XEMS and the POS look on a typical office or counter PC.\n\nThe worked examples in this manual were **really saved** in the demo database, so you can see their effect on stock, the books and the reports: **PO#0000616**, **VPT#0001450**, **JV#0006405** and POS sale **SI#0468371**."),
+# list screen: pager not visible at 1920
+("| 5 | **Pager** | Previous / page numbers / next. |\n| 6 | **Entries & View** | Record count and rows per page (25, 50, 100…). |\n",
+ "\nAt the bottom of every list (scroll down) are the **pager** (Previous / page numbers / Next) and **View** (rows per page: 25, 50, 100…).\n"),
+# PO listing
+("| 7 | **Status column** | Open POs can still be loaded into Receiving. |\n\n**Creating a PO — sample entry**",
+ "| 7 | **Status column** | Open POs can still be loaded into Receiving. |\n| 8 | **New PO** | The sample **PO#0000616** saved below appears at the top: Golden Century Marketing, ref. SAMPLE-0001, ₱2,360.00, **Open**. |\n\n**Creating a PO — sample entry (saved)**"),
+("| 7 | **Save** | Saves the PO and gives it a PO# |\n| 8 | **Cancel** | Leaves without saving (XEMS asks *\"Leave site?\"*; click **Leave**) |\n\n**Sample PO printout (XEMS, via the Printer Service):**\n\n![Sample purchase order printout](images/pr_po.png)",
+ "| 7 | **Save** | Saves the PO and gives it a PO# |\n| 8 | **Cancel** | Leaves without saving (XEMS asks *\"Leave site?\"*; click **Leave**) |\n\nAfter **Save**, XEMS confirms and offers to print:\n\n![PO saved](images/x22b_po_saved.png)\n\n| # | Button | What it does |\n|---|---|---|\n| 1 | **Print Order** | Sends the PO to the **Printer Service**, which opens a print preview (below). |\n| 2 | **Close** | Closes the message. You can print later with **Print** on the PO list. |\n\n**The Printer Service preview** opens in its own window on top of XEMS (if you don't see it, click its icon on the taskbar):\n\n![Printer Service preview of PO#0000616](images/ps_po_preview.png)\n\n| # | Part | Description |\n|---|---|---|\n| 1 | **Preview window** | Titled with the document number (**PO#0000616**). Use the arrows to page through and the magnifier to zoom. |\n| 2 | **Print icon** | Opens the Windows **Print** dialog. Pick the printer (here **Bullzip PDF Printer**, which saves a PDF) and click **Print**. |\n\n**Real PO printout from the Printer Service (PO#0000616):**\n\n![Real purchase order printout](images/real_ps_po.png)"),
+# Receiving
+("| 6 | **Totals** | Total received, discounts and unpaid balance for the listed period. |\n\n**Receiving — sample entry**\n\n![Sample receiving entry](images/x24_receiving_new_sample.png)",
+ "| 6 | **New receiving** | The sample **VPT#0001450** saved below: Golden Century Marketing, INV-SAMPLE-1001, ₱2,360.00, unpaid. |\n\n**Receiving — sample entry (saved)**\n\n1. Click **Create** and choose the **Vendor**.\n2. Click **Purchase Orders [Insert]** (or press **[Insert]**). The **Open Transactions** window lists the vendor's open POs:\n\n![Loading an open PO](images/x24a_receiving_load_po.png)\n\n| # | Control | Description |\n|---|---|---|\n| 1 | **Open PO** | PO#0000616 for ₱2,360.00, dated 12/16/2026. |\n| 2 | **Add PO** | Copies the PO's items, quantities and costs into the receiving. |\n| 3 | **[Esc] Close** | Closes the window. |\n\n3. Type the **LOT#** and **EXPIRY** of each line, the supplier's **Invoice #** and a **Memo**, then click **Save**.\n\n![Sample receiving entry](images/x24_receiving_new_sample.png)"),
+("| 6 | **Item line** | Product, **LOT#**, **EXPIRY**, barcode, **QTY**, **COST**, discount, amount. Lot and expiry are required for expirable medicines. |\n| 7 | **Totals** | Items, accounts, volume rebates, decimal adjustment (short/over) and **AMOUNT DUE**. |\n| 8 | **[F7] Barcode** | Scan barcodes to add items quickly. |\n| 9 | **Save** | Posts the receiving: stock goes up and a VPT# is created. |\n\n![Sample receiving / voucher payable printout](images/pr_vpt.png)",
+ "| 6 | **Loaded PO** | The PO that was added (PO#0000616 · ₱2,360.00). Click **Remove** to take it off. |\n| 7 | **Item line** | PO#0000616 · BIOGESIC 500MG TAB · **LOT# L2412A** · **EXPIRY 12/31/2028** · barcode · **QTY 500** · **COST 4.72** · amount 2,360.00. |\n| 8 | **Totals** | Items, accounts, volume rebates, decimal adjustment (short/over) and **AMOUNT DUE**. |\n| 9 | **Save** | Posts the receiving: stock goes up and a VPT# is created. **[F7] Barcode** (bottom) lets you scan items in. |\n\nXEMS asks you to confirm, because a receiving **cannot be undone**:\n\n![Confirm receiving](images/x24b_receiving_confirm.png)\n\n| # | Button | What it does |\n|---|---|---|\n| 1 | **Continue** | Posts the receiving. |\n| 2 | **Cancel** | Goes back to the form. |\n\nIt then shows *\"Good Job! Data has been Saved Successfully\"* with **Print Items**. Clicking it sends the voucher to the Printer Service:\n\n![Document sent to the Printer Service](images/x24c_document_sent.png)\n\n*\"Document has been Sent. Check your task bar for printer Window.\"* Click **OK** (1), then open the Printer Service preview from the taskbar and print it as in 4.1.\n\n**Real receiving / voucher printout (VPT#0001450):**\n\n![Real receiving voucher printout](images/real_ps_vpt.png)\n\n### 4.2.1 The effect: the item's stock card\n\nTo see an item's movement history, open any PO or Receiving form, put the cursor on an item line and press **[F10]**. The **Stock Card** opens in a new tab.\n\n![Stock card after the sample receiving](images/x12_stockcard_after_receiving.png)\n\n| # | Part | Description |\n|---|---|---|\n| 1 | **The sample receiving** | **VPT#0001450 · 12/16/2026 · QTY-IN 500** · balance **1,297** · cost 4.72 · expiry 12/31/2028 · batch L2412A · Golden Century Marketing · ₱2,360.00. |\n| 2 | **QTY-OUT** | Each POS sale (SI# cash, CI# credit) takes stock out. |\n| 3 | **Balance** | Running stock after every movement: 797 before the receiving, **1,297** after. |\n| 4 | **Expiry / Batch / Vendor** | Filled in from the receiving, so expiring lots can be traced. |\n| 5 | **Totals** | Total IN, total OUT and **BALANCE** for the item. Click the underlined numbers for details. |\n| 6 | **Stock card tab** | Opens as a separate tab: *BIOGESIC 500MG TAB (PIECE) – 1659*. |"),
+# Collections
+("| 1 | **Create** | New collection. |\n| 2 | **ORM#** | Official receipt number. |\n| 3 | **Status** | Cash, Check, etc. |\n| 4 | **Total** | Total collected for the listed period. |",
+ "| 1 | **Create** | New collection. |\n| 2 | **OR#** | Official receipt number. |\n| 3 | **Status** | Cash, Check, etc. |\n| 4 | **Search** | Find a payee, OR# or reference. |"),
+("| 3 | **Account** | Where the money goes (e.g. **Cash on Hand (111)**) with its current balance. |",
+ "| 3 | **Account** | Where the money goes (e.g. **Cash on Hand (111)**) with its current balance. Here it shows ₱134,140.77, which is ₱1,000 lower than before because of the sample journal entry in Section 6. |"),
+("![Sample official receipt (collection)](images/pr_or.png)",
+ "![Illustrative official receipt (collection)](images/pr_or.png)"),
+# JE
+("| 3 | **Create** | New journal entry. |\n| 4 | **Memo** | Explanation of each entry. Always write one. |\n\n**Sample entry: replenishing petty cash**",
+ "| 3 | **Create** | New journal entry. |\n| 4 | **New entry** | The sample **JV#0006405** saved below (₱1,000.00). |\n| 5 | **Memo** | Explanation of each entry. Always write one. |\n\n**Sample entry: replenishing petty cash (saved)**"),
+("| 6 | **Memo** | Sample entry: petty cash replenishment |\n\n![Sample journal voucher printout](images/pr_jv.png)",
+ "| 6 | **Memo** | Sample entry: petty cash replenishment (user manual demo) |\n| 7 | **Save** | Saves the entry as JV#0006405 and offers **Print Journal**. |\n\n**Real journal voucher printout from the Printer Service (JV#0006405):**\n\n![Real journal voucher printout](images/real_ps_jv.png)\n\n**The effect:** Petty Cash Fund goes up and Cash on Hand goes down by ₱1,000. See the Trial Balance in 7.4."),
+# Sales history
+("| 3 | **Code** | SI# / CI# invoice number. Matches the number on the customer's receipt. |\n| 4 | **Balance** | Unpaid amount of credit sales; collections bring it to zero. |",
+ "| 3 | **The sample POS sale** | **SI#0468371 · 12/16/2026 16:19 · clerk 4576 · WALK-IN · ₱110.00**. It appears here as soon as the cashier posts it. |\n| 4 | **Code** | SI# / CI# invoice number. Matches the number on the customer's receipt. |\n| 5 | **Clerk Code** | The clerk entered in the POS Post Order window. |\n| 6 | **Balance** | Unpaid amount of credit sales; collections bring it to zero. |"),
+# Inventory summary
+("| 3 | **Print** | Print through the Printer Service. |\n| 4 | **Item lines** | ID, item name, quantity, cost and amount. |",
+ "| 3 | **Print** | Print through the Printer Service. |\n| 4 | **Sample item** | BIOGESIC 500MG TAB (ID 1659) now appears, valued at cost 4.72. Its net movement in the period includes the 500 received. |\n| 5 | **Page total** | Total quantity and value; it rose from ₱14,678.76 to ₱16,637.56 after the sample receiving. |"),
+]
+for a, b in R:
+    if a not in t:
+        print("NOT FOUND:", a[:80].replace("\n", " | "))
+    t = t.replace(a, b)
+MD.write_text(t, encoding="utf-8")
+print("done")

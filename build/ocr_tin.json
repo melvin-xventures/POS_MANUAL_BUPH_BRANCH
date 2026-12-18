@@ -1,0 +1,211 @@
+﻿{
+    "p14_post_order_filled.png":  [
+
+                                  ],
+    "p22_readings_menu.png":  [
+
+                              ],
+    "x10_inventory_listing.png":  [
+
+                                  ],
+    "p10_transaction_empty.png":  [
+
+                                  ],
+    "p11_item_search.png":  [
+
+                            ],
+    "x26_collection_new.png":  [
+
+                               ],
+    "p17_payment_options.png":  [
+
+                                ],
+    "x28_je_new_sample.png":  [
+
+                              ],
+    "x22b_po_saved.png":  [
+
+                          ],
+    "p24_held_in_queue.png":  [
+
+                              ],
+    "x41_rpt_cashier_summary.png":  [
+
+                                    ],
+    "x04_sidemenu_transactions.png":  [
+
+                                      ],
+    "x24c_document_sent.png":  [
+
+                               ],
+    "x44_rpt_sales_history.png":  [
+
+                                  ],
+    "x22_po_new_sample.png":  [
+
+                              ],
+    "p16_discount.png":  [
+
+                         ],
+    "x24_receiving_new_sample.png":  [
+
+                                     ],
+    "p42_senior_id_used.png":  [
+
+                               ],
+    "p60_admin_tools.png":  [
+
+                            ],
+    "x01_general_menu.png":  [
+
+                             ],
+    "ps_po_preview.png":  [
+                              [
+                                  835,
+                                  285,
+                                  934,
+                                  300
+                              ]
+                          ],
+    "x24b_receiving_confirm.png":  [
+
+                                   ],
+    "p41_senior_new.png":  [
+
+                           ],
+    "x27_je_listing.png":  [
+                               [
+                                   1321,
+                                   666,
+                                   1440,
+                                   682
+                               ]
+                           ],
+    "p23_xreading.png":  [
+
+                         ],
+    "x21_po_item_search.png":  [
+
+                               ],
+    "x40_reports_index.png":  [
+
+                              ],
+    "x23_receiving_listing.png":  [
+
+                                  ],
+    "p30_recash_count.png":  [
+
+                             ],
+    "x05_chart_accounts.png":  [
+
+                               ],
+    "x20_po_listing.png":  [
+
+                           ],
+    "p02_sales_menu.png":  [
+
+                           ],
+    "x46_rpt_income_statement.png":  [
+
+                                     ],
+    "x24a_receiving_load_po.png":  [
+
+                                   ],
+    "x12_stockcard_after_receiving.png":  [
+
+                                          ],
+    "p11b_stock_after_sale.png":  [
+
+                                  ],
+    "x03_sidemenu.png":  [
+
+                         ],
+    "x25_collections_listing.png":  [
+
+                                    ],
+    "p13_unposted_list.png":  [
+
+                              ],
+    "x43_rpt_trial_balance.png":  [
+                                      [
+                                          552,
+                                          738,
+                                          652,
+                                          755
+                                      ]
+                                  ],
+    "p40_senior_pwd.png":  [
+
+                           ],
+    "x42_rpt_filters.png":  [
+
+                            ],
+    "p50_cashier_summary.png":  [
+
+                                ],
+    "x02_branches.png":  [
+                             [
+                                 800,
+                                 265,
+                                 905,
+                                 281
+                             ],
+                             [
+                                 800,
+                                 354,
+                                 905,
+                                 370
+                             ],
+                             [
+                                 800,
+                                 488,
+                                 905,
+                                 504
+                             ],
+                             [
+                                 800,
+                                 532,
+                                 905,
+                                 548
+                             ],
+                             [
+                                 800,
+                                 711,
+                                 905,
+                                 727
+                             ],
+                             [
+                                 800,
+                                 845,
+                                 905,
+                                 861
+                             ],
+                             [
+                                 800,
+                                 309,
+                                 912,
+                                 325
+                             ]
+                         ],
+    "x45_rpt_inventory_summary.png":  [
+
+                                      ],
+    "p15_sale_saved.png":  [
+
+                           ],
+    "x06_workforce.png":  [
+
+                          ],
+    "p20_sales_history.png":  [
+
+                              ],
+    "p21_history_details.png":  [
+
+                                ],
+    "x11_item_view.png":  [
+
+                          ],
+    "p12_order_items.png":  [
+
+                            ]
+}
